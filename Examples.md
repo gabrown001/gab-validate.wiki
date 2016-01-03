@@ -15,12 +15,12 @@ To validate a Boolean:
 To validate a String:
 
 ```java
-   Validate.defineString("HelloWorld").testEqualsNoCase("hELLOwORLD")
+   Validate.defineString("HelloWorld").testEqualsNoCase("hELLOwORLD").testMaxLength(10)
                     .throwExceptionOnFailedValidation().validate();
 ```
 
 ```java
-   boolean retVal = Validate.defineString("HelloWorld")
+   boolean retVal = Validate.defineString("HelloWorld").testMaxLength(10)
                             .testEqualsNoCase("hELLOwORLD")
                             .validate();
 ```
