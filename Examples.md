@@ -20,6 +20,7 @@ To validate a String:
 ```
 
 ```java
-   boolean retVal = Validate.defineString("HelloWorld").testEqualsNoCase("hELLOwORLD")
+   boolean retVal = Validate.defineString("HelloWorld")
+                            .testEqualsNoCase("hELLOwORLD")
                             .validate();
 ```
