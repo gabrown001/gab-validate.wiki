@@ -3,12 +3,15 @@
 To validate a Boolean:
 
 ```java
-   Validate.defineBoolean(name != null && name.length() > 0).testTrue()
-           .throwExceptionOnFailedValidation().validate();
+   Validate.defineBoolean(name != null && name.length() > 0)
+           .testTrue()
+           .throwExceptionOnFailedValidation()
+           .validate();
 ```
 
 ```java
-    boolean retVal = Validate.defineBoolean(name != null && name.length() > 0).testTrue()
+    boolean retVal = Validate.defineBoolean(name != null && name.length() > 0)
+                             .testTrue()
                              .validate();
 ```
 
