@@ -5,7 +5,7 @@ To validate a Boolean:
 ```java
    Validate.defineBoolean(name != null && name.length() > 0)
            .testTrue()
-           .throwExceptionOnFailedValidation()
+           .throwValidationExceptionOnFail()
            .validate();
 ```
 
@@ -20,7 +20,7 @@ To validate a String:
 ```java
    Validate.defineString("HelloWorld").testEqualsNoCase("hELLOwORLD")
            .testMaxLength(10)
-           .throwExceptionOnFailedValidation()
+           .throwValidationExceptionOnFail()
            .validate();
 ```
 
